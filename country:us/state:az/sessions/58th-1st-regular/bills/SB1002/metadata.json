@@ -80,6 +80,7 @@
     "division_id": "ocd-division/country:us/state:az"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T20:06:29Z"
+    "logs_latest_update": "2026-12-05T20:06:29Z",
+    "text_extraction_latest_update": "2026-12-05T20:07:14.116285Z"
   }
 }

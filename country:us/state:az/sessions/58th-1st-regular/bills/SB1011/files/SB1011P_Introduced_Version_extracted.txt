@@ -1,0 +1,8 @@
+Title: SB1011 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+
+================================================================================
+
+SB1011 - 581R - I Ver PREFILED    DEC 02 2026 REFERENCE TITLE: photo enforcement systems; speed limit State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1011 Introduced by Senator Kavanagh AN ACT Amending title 28, chapter 3, article 21, Arizona Revised Statutes, by adding section 28-1208; relating to photo enforcement systems. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Title 28, chapter 3, article 21, Arizona Revised Statutes, is amended by adding section 28-1208, to read: START_STATUTE28-1208. Photo enforcement system; citation; minimum detected speed; school crossing exception; warning letters A. Notwithstanding any other law, a local authority or agency of this state may not use a photo enforcement system to issue a citation or summons for a violation of article 6 of this chapter if the detected speed is less than fifteen miles per hour over the posted speed limit. B. Subsection A of this section does not apply to a school crossing that is delineated by signs as PRESCRIBED by section 28-797, subsection D. C. This SECTION does not Prohibit a local authority or agency of this state that OPERATES a photo enforcement system from issuing or causing to be issued a warning letter to a person whose speed detected by the photo enforcement system exceeds the posted speed limit by any amount.END_STATUTE

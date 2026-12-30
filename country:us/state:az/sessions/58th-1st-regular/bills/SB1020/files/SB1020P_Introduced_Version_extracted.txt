@@ -1,0 +1,10 @@
+Title: SB1020 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SB1020 - 581R - I Ver CORRECTED   Dec 22 2026 PREFILED    Dec 15 2026 REFERENCE TITLE: photo enforcement system; signal duration State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1020 Introduced by Senator Kavanagh AN ACT Amending section 28-1205, Arizona Revised Statutes; relating to photo enforcement SYSTEMS. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Section 28-1205, Arizona Revised Statutes, is amended to read: START_STATUTE28-1205. Red light running; traffic control device compliance a. A violation of article 3 of this chapter that is detected by a photo enforcement system may only result in a traffic ticket and complaint if the traffic control device involved in the violation conforms to the manual and specifications prescribed in section 28-641 and pursuant to subsection B of this section. B. Notwithstanding any other law, A photo enforcement system may detect a violation only for failing to obey a steady red signal from a traffic control device if the steady circular or yellow arrow signal immediately PRECEDING the red signal has a duration of at least four and one-half seconds or more if warranted by generally accepted professional traffic engineering standards for the traffic movement at the intersection, whichever is greater. C. Each local authority or agency of this state that operates a photo enforcement system shall verify and document compliance with the requirements of subsection B of this section and shall retain the record of compliance while the photo enforcement system is operational and be made AVAILABLE for public inspection pursuant to Title 39, chapter 1.END_STATUTE

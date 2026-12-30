@@ -1,0 +1,10 @@
+Title: SB1044 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SB1044 - 581R - I Ver CORRECTED   Dec 22 2026 PREFILED    Dec 16 2026 REFERENCE TITLE: appropriation; artificial intelligence; border security State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1044 Introduced by Senator Rogers AN ACT Appropriating monies to the department of public safety. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Appropriation; department of public safety; artificial intelligence; border security A. The sum of $5,000,000 is appropriated from the state general fund in fiscal year 2027-2028 to the department of public safety for artificial intelligence relating to border security. B. The department of public safety may distribute monies appropriated in subsection A of this section to local law enforcement agencies to enforce border security by using artificial intelligence.

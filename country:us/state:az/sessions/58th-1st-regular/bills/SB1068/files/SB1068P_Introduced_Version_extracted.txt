@@ -1,0 +1,10 @@
+Title: SB1068 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SB1068 - 581R - I Ver CORRECTED   Dec 22 2026 PREFILED    Dec 16 2026 REFERENCE TITLE: appropriation; ADOT; turn lane State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1068 Introduced by Senator Rogers AN ACT Appropriating monies to the Department of Transportation. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Appropriation; department of transportation; State Route 87 and State Route 260; additional right turn lane The sum of $9,200,000 is appropriated from the state general fund in fiscal year 2027-2028 to the department of transportation for costs associated with planning, designing, constructing and acquiring rights-of-way or easements for an additional right turn lane at the intersection of State Route 87 and State Route 260.

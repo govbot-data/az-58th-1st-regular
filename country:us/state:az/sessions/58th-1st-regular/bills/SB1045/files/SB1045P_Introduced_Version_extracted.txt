@@ -1,0 +1,10 @@
+Title: SB1045 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SB1045 - 581R - I Ver CORRECTED   Dec 22 2026 PREFILED    Dec 16 2026 REFERENCE TITLE: appropriation; fencing; border; high-crossing areas State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1045 Introduced by Senator Rogers AN ACT Appropriating monies to the department of public safety. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Appropriation; department of public safety; border; supplemental fencing; high-crossing areas The sum of $20,000,000 is appropriated from the state general fund in fiscal year 2027-2028 to the department of public safety to reimburse cities, towns and counties that install supplemental fencing or bollard walls in high-crossing areas along the southern border of this state.

@@ -1,0 +1,10 @@
+Title: SB1069 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SB1069 - 581R - I Ver CORRECTED   Dec 22 2026 PREFILED    Dec 16 2026 REFERENCE TITLE: appropriation; Route 60; intersection improvements State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1069 Introduced by Senator Rogers AN ACT Appropriating monies to the Department of Transportation. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Appropriation; department of transportation; U.S. Route 60 and Superstition mountain drive; left turn lane; intersection improvements The sum of $1,000,000 is appropriated from the state general fund in fiscal year 2027-2028 to the department of transportation for costs associated with planning, designing, constructing and acquiring of rights-of-way or easements for an additional left turn lane and other intersection improvements at the intersection of U.S. Route 60 and Superstition Mountain Drive.

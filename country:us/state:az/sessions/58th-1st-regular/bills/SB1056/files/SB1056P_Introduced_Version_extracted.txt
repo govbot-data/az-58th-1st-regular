@@ -1,0 +1,10 @@
+Title: SB1056 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SB1056 - 581R - I Ver CORRECTED   Dec 22 2026 PREFILED    Dec 16 2026 REFERENCE TITLE: marriage; social security; name change State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1056 Introduced by Senator Rogers AN ACT amending title 25, chapter 1, article 3, arizona revised statutes, by adding section 25-122; relating to Marriage. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Title 25, chapter 1, article 3, Arizona Revised Statutes, is amended by adding section 25-122, to read: START_STATUTE25-122. Marriage; name change; social security; card Beginning January 1, 2028, the department of health services vital records and the department of transportation shall adopt policies and procedures for this state to participate in the system that allows a person who has married in this state to apply online through the United States social security administration for a replacement social security card that reflects the person's married name. END_STATUTE

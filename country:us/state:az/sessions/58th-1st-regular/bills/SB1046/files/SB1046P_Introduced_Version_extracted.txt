@@ -1,0 +1,10 @@
+Title: SB1046 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SB1046 - 581R - I Ver CORRECTED   Dec 22 2026 PREFILED    Dec 16 2026 REFERENCE TITLE: appropriation; short-term detention holds State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1046 Introduced by Senator Rogers AN ACT Appropriating monies to the department of public safety. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Appropriation; department of public safety; short-term detention holds The sum of $20,000,000 is appropriated from the state general fund in fiscal year 2027-2028 to the department of public safety to reimburse cities, towns and counties in this state for costs associated with short-term detention holds for unauthorized aliens.

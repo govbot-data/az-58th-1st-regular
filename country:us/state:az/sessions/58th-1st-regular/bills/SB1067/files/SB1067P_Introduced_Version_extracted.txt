@@ -1,0 +1,10 @@
+Title: SB1067 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SB1067 - 581R - I Ver CORRECTED   Dec 22 2026 PREFILED    Dec 16 2026 REFERENCE TITLE: appropriation; State Route 64; study State of Arizona Senate Fifty-eighth Legislature First Regular Session 2027 SB 1067 Introduced by Senator Rogers AN ACT Appropriating monies to the department of transportation. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Appropriation; department of transportation; traffic and safety study; State Route 64; report A. The sum of $500,000 is appropriated from the state general fund in fiscal year 2027-2028 to the department of transportation to conduct a traffic and safety study on State Route 64 from the city of Williams to the Grand Canyon. B. On or before December 31, 2027, the department shall submit a report on the study prescribed by subsection A of this section to the governor, the president of the senate and the speaker of the house of representatives and shall include any recommendations for traffic and safety improvements along State Route 64.

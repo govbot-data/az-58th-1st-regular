@@ -1,0 +1,10 @@
+Title: HB2020 - 581R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HB2020 - 581R - I Ver PREFILED    DEC 17 2026 REFERENCE TITLE: patient rights; health care services. State of Arizona House of Representatives Fifty-eighth Legislature First Regular Session 2027 HB 2020 Introduced by Representative Rose D Cosponsored by: Representatives Khalaf, Rogers AN ACT Amending title 1, Arizona Revised Statutes, by adding chapter 9; relating to health care services. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Title 1, Arizona Revised Statutes, is amended by adding chapter 9, to read: CHAPTER 9 PATIENTS' RIGHTS ARTICLE 1. PATIENTS' RIGHTS START_STATUTE1-901. Patients; rights; duties of health professionals; definitions A. Each patient who receives health care services in this state has the right to receive the health care services from a health professional who abides by the following principles: 1. To act only in the patient's best interest. 2. To do no harm. 3. To ensure that each medical decision, proposed diagnostic or therapeutic procedure and course of action, except in an emergency, requires informed consent. B. For the purposes of this section: 1. "Conception" means the fusion of a human spermatozoon with a human ovum. 2. "Health professional" has the same meaning prescribed in section 32-3201. 3. "Human being" means an individual member of the species homo sapiens from and after conception. 4. "Patient" means a person who receives or seeks health care services. 5. "Person" means a human being. END_STATUTE

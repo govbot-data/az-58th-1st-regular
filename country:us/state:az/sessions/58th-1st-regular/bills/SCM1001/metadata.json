@@ -226,6 +226,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T20:06:29Z",
     "text_extraction_latest_update": "2026-12-11T19:25:20.477207Z",
-    "text_extraction_from_logs_update": "2026-12-05T20:06:29Z"
+    "text_extraction_from_logs_update": "2026-12-05T20:06:29Z",
+    "substance_rebuild": "az/58th-1st-regular:2027-01-01-az-map-text"
   }
 }
